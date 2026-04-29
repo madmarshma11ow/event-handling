@@ -1,0 +1,21 @@
+.buttons {
+  width: 300px;
+  display: flex;
+  gap: 40px;
+  margin: 50px auto;
+}
+.buttons-custom-btn__btn,
+.buttons-log-btn__btn {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: aliceblue;
+}
+.buttons-custom-btn__btn:hover,
+.buttons-log-btn__btn:hover {
+  cursor: pointer;
+  background-color: rgb(219, 226, 233);
+}
+.buttons-custom-btn__btn:active,
+.buttons-log-btn__btn:active {
+  background-color: aliceblue;
+}
